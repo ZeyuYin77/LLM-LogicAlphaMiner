@@ -1,0 +1,15 @@
+baostock==0.8.9
+gym
+matplotlib #==3.7.1
+numpy #==1.24.3
+pandas #==1.5.3
+qlib  #==0.9.0
+sb3_contrib #==1.8.0
+stable_baselines3 #==1.8.0
+torch #==1.13.0
+shimmy #==1.1.0
+fire
+transformers>=4.41.0
+accelerate>=0.29.3
+safetensors>=0.4.3
+sentencepiece>=0.1.99
