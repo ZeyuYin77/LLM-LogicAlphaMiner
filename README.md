@@ -1,4 +1,4 @@
-# LLM-LogicAlphaMiner项目
+# LLM-LogicAlphaMiner
 
 
 ### Data Preparation
